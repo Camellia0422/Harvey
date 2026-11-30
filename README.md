@@ -15,6 +15,11 @@
 
 识别、数量、药品名称及日期都应核对后保存。食品建议日期只用于帮助安排查看，不代表食品安全判断；药品有效期请以实物包装为准。
 
+## 下载安卓测试版
+
+[下载 APK（Android 6.0 及以上）](https://github.com/Camellia0422/Harvey/releases/download/v1.0.0-demo/homekeeper-appui-final.apk) · [查看版本说明](https://github.com/Camellia0422/Harvey/releases/tag/v1.0.0-demo)
+
+这是演示测试包，包含示例数据；在线 DeepSeek、语音、扫码与通知的使用条件见版本说明和下方限制。
 ## 运行与构建
 
 - Android Studio；JDK 17；Android SDK Platform 35、Build Tools 35。
