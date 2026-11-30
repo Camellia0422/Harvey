@@ -1,0 +1,16 @@
+<resources>
+    <color name="ui_primary">#295140</color>
+    <color name="ui_primary_deep">#244E3B</color>
+    <color name="ui_accent">#D7ED91</color>
+    <color name="ui_background">#EDF4E9</color>
+    <color name="ui_surface">#FBFDF7</color>
+    <color name="ui_surface_soft">#EAF2E8</color>
+    <color name="ui_text_primary">#243029</color>
+    <color name="ui_text_secondary">#536B5D</color>
+    <color name="ui_text_hint">#71877B</color>
+    <color name="ui_border">#CCDDCD</color>
+    <color name="ui_warning">#A15538</color>
+    <color name="ui_danger">#A25949</color>
+    <color name="ui_on_primary">#F5FFF0</color>
+    <color name="ui_ripple">#3344765B</color>
+</resources>

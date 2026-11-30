@@ -1,0 +1,16 @@
+<resources>
+    <dimen name="ui_space_xs">4dp</dimen>
+    <dimen name="ui_space_sm">8dp</dimen>
+    <dimen name="ui_space_md">16dp</dimen>
+    <dimen name="ui_space_lg">20dp</dimen>
+    <dimen name="ui_radius_input">12dp</dimen>
+    <dimen name="ui_radius_button">16dp</dimen>
+    <dimen name="ui_radius_card">18dp</dimen>
+    <dimen name="ui_radius_dialog">22dp</dimen>
+    <dimen name="ui_min_touch">48dp</dimen>
+    <dimen name="ui_icon_size">20dp</dimen>
+    <dimen name="ui_text_caption">12sp</dimen>
+    <dimen name="ui_text_body">14sp</dimen>
+    <dimen name="ui_text_section">18sp</dimen>
+    <dimen name="ui_text_title">25sp</dimen>
+</resources>

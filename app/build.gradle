@@ -1,0 +1,5 @@
+apply plugin: 'com.android.application'
+android { namespace 'cn.homekeeper'; compileSdk 35
+ defaultConfig { applicationId 'cn.homekeeper'; minSdk 23; targetSdk 33; versionCode 1; versionName '1.0' }
+}
+dependencies { implementation 'com.google.mlkit:text-recognition-chinese:16.0.1' }

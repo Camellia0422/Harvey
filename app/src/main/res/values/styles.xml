@@ -1,0 +1,36 @@
+<resources>
+    <style name="Theme.Homekeeper" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">@color/ui_primary</item>
+        <item name="android:colorControlActivated">@color/ui_primary</item>
+        <item name="android:colorButtonNormal">@color/ui_surface_soft</item>
+        <item name="android:textColorPrimary">@color/ui_text_primary</item>
+        <item name="android:textColorSecondary">@color/ui_text_secondary</item>
+        <item name="android:windowBackground">@color/ui_background</item>
+        <item name="android:statusBarColor">@color/ui_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/ui_primary_deep</item>
+        <item name="android:alertDialogTheme">@style/Theme.Homekeeper.Dialog</item>
+        <item name="android:editTextStyle">@style/Widget.Homekeeper.EditText</item>
+    </style>
+    <style name="Theme.Homekeeper.Dialog" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">@color/ui_primary</item>
+        <item name="android:colorControlActivated">@color/ui_primary</item>
+        <item name="android:textColorPrimary">@color/ui_text_primary</item>
+        <item name="android:textColorSecondary">@color/ui_text_secondary</item>
+        <item name="android:colorBackground">@color/ui_surface</item>
+        <item name="android:windowBackground">@drawable/dialog_surface</item>
+        <item name="android:editTextStyle">@style/Widget.Homekeeper.EditText</item>
+    </style>
+    <style name="Widget.Homekeeper.EditText" parent="android:style/Widget.Material.EditText">
+        <item name="android:background">@drawable/input_surface</item>
+        <item name="android:textColor">@color/ui_text_primary</item>
+        <item name="android:textColorHint">@color/ui_text_hint</item>
+        <item name="android:minHeight">@dimen/ui_min_touch</item>
+        <item name="android:paddingLeft">12dp</item>
+        <item name="android:paddingRight">12dp</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">8dp</item>
+    </style>
+</resources>
